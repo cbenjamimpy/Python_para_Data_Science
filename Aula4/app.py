@@ -77,6 +77,8 @@ st.sidebar.write("Python para Data Science")
 
 st.sidebar.write("Professor: Daniel Vieira")
 
+st.sidebar.write("Aluno: Celso Benjamim")
+
 st.sidebar.write("Data: 05/12/2026")
 
 st.sidebar.divider()
